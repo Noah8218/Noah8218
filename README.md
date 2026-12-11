@@ -84,7 +84,7 @@
   </tr>
   <tr>
     <td width="360" valign="top">
-      <a href="https://github.com/Noah8218/OpenVisionLab-Vision-SDK"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab-Vision-SDK/main/docs/images/matching_detection_result.png" alt="Template-matching results" width="360"></a>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Vision-SDK"><img src="https://raw.githubusercontent.com/Noah8218/Noah8218/main/assets/vision-sdk-challenge-mobile-en.gif" alt="Seven Vision SDK inspections, from solder-pad selection and edge matching to AFM step-height measurements" width="360"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab-Vision-SDK">Vision SDK</a></h3>
@@ -93,7 +93,7 @@
         <li>Use UI-independent 2D and height-map/full-XYZ 3D computation.</li>
         <li>Read shared result states, metrics and overlays.</li>
       </ul>
-      <a href="https://github.com/Noah8218/OpenVisionLab-Vision-SDK">Repository</a>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Vision-SDK">Repository</a> · <a href="https://raw.githubusercontent.com/Noah8218/Noah8218/main/assets/vision-sdk-challenge-mobile-en.gif">English GIF</a> · <a href="https://raw.githubusercontent.com/Noah8218/Noah8218/main/assets/vision-sdk-challenge-mobile-ko.gif" lang="ko">한국어 GIF</a> · <a href="https://github.com/Noah8218/Noah8218/blob/main/assets/vision-sdk-inspection-credits.md">Image credits</a>
     </td>
   </tr>
   <tr>
@@ -122,7 +122,7 @@
 | **2D Workbench** | 2.2.0 | Judges detection Steps in sequence: after an NG Step, Steps that do not use its output still run. Bundles Vision SDK 3.3 so Stop and Step timeouts cancel SDK Tools, and fixes Tool defects found by running every Tool in the app. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.8.2 | Adds an optional reference-surface RMS limit to Thickness, bulk expected results and named failure causes in Validation, and faster workspace tab switching. Reports validation with no expected decisions separately from matched results, clarifies Tool Lab displays, and uses neutral gray surfaces with plainer wording. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.2.0 | Introduces six workspaces for equipment, process authoring, acquisition, simulation, experiments and result analysis, with explicit single-step authoring and sequence flow views. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
-| **Vision SDK** | 3.3.0 | Adds an optional trimmed peak-to-valley to Warpage, a trimmed-RMSE limit to surface pose refinement and opt-in RotatedCaliperTool diagnostic overlays. Matching rechecks the pose grid at run time. [Changelog](https://github.com/Noah8218/OpenVisionLab-Vision-SDK/blob/main/CHANGELOG.md) |
+| **Vision SDK** | 3.4.1 | The English and Korean guides show how to build the packages and measure a slot, including the result when one wall is missing. [Release notes](https://github.com/Noah8218/OpenVisionLab-Vision-SDK/releases/tag/v3.4.1) |
 | **Raw Buffer Visualizer** | 2.2.6 | Keeps the last valid view when extreme zoom exceeds rendering precision, lets Fit retry after a rendering failure, and blocks visible PNG export while the view has a rendering error. [Changelog](https://github.com/Noah8218/RawBufferVisualizer/blob/main/CHANGELOG.md) |
 
 ## Roadmap
