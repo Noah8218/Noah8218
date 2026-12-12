@@ -70,14 +70,14 @@
   </tr>
   <tr>
     <td width="360" valign="top">
-      <a href="https://github.com/Noah8218/OpenVisionLab-Machine-Studio"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab-Machine-Studio/3b1300bb9052df4e755e89eb5f1e36a431528a47/docs/images/simulation.png" alt="Machine simulation with the equipment scene and runtime diagnostics" width="360"></a>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Machine-Studio"><img src="assets/openvisionlab-machine-studio.gif" alt="A conveyor stops a part under two virtual cameras, then sends it to the green OK exit" width="360"></a><br><sub>Virtual conveyor inspection · 1.45× playback</sub>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab-Machine-Studio">Machine Studio</a></h3>
-      <p>Configure a virtual machine, write its control sequence and check behavior before hardware commissioning.</p>
+      <p>Test a machine sequence before the hardware is ready.</p>
       <ul>
-        <li>Arrange devices, signals, sequences and virtual cameras.</li>
-        <li>Run simulations and review faults, scenario checks and records.</li>
+        <li>Watch the conveyor stop for a top image and a height scan.</li>
+        <li>Trace the sensor signals and see why the part takes the green exit.</li>
       </ul>
       <a href="https://github.com/Noah8218/OpenVisionLab-Machine-Studio">Repository</a>
     </td>
