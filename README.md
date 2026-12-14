@@ -28,16 +28,16 @@
 <table>
   <tr>
     <td width="360" valign="top">
-      <a href="https://github.com/Noah8218/OpenVisionLab"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab/main/docs/assets/demo/readme-workflows/recipe-teaching.gif" alt="Create a Recipe, load an image and teach inspection tools" width="360"></a>
+      <a href="https://github.com/Noah8218/OpenVisionLab"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab/main/docs/assets/demo/readme-workflows/workbench-tour.gif" alt="2D Workbench showing color masks, a USB connector inspection and PCB alignment" width="360"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab">2D Workbench</a></h3>
-      <p>Build and validate rule-based 2D inspection Recipes on Windows with OpenCvSharp and C#.</p>
+      <p>Build and test 2D inspections on Windows.</p>
       <ul>
-        <li>Teach Tools, ROIs and acceptance limits in an ordered Pipeline.</li>
-        <li>Save Recipes and compare Good/Bad samples with batch inspection.</li>
+        <li>Connect Edge Matching, Align and Mean to measure the same region after the board rotates.</li>
+        <li>Save the recipe and compare results across a batch of images.</li>
       </ul>
-      <a href="https://github.com/Noah8218/OpenVisionLab">Repository</a>
+      <a href="https://github.com/Noah8218/OpenVisionLab">Repository</a> · <a href="https://github.com/Noah8218/OpenVisionLab#license">Image credits</a>
     </td>
   </tr>
   <tr>
@@ -119,7 +119,7 @@
 | Project | Latest version | What changed |
 | --- | --- | --- |
 | **Labeling Studio** | 0.4.4 | Ran the full workflow on real PCB images (VisA PCB4): labels imported, YOLOv8n and YOLO11n trained and compared in the app, and TensorRT engines built with the edge runtime. Label import now keeps the chosen split. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
-| **2D Workbench** | 2.2.0 | Judges detection Steps in sequence: after an NG Step, Steps that do not use its output still run. Bundles Vision SDK 3.3 so Stop and Step timeouts cancel SDK Tools, and fixes Tool defects found by running every Tool in the app. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
+| **2D Workbench** | 2.3.0 | Create masks from color or local contrast, measure aligned parts, and review detections across images. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.9.1 | Restores the original PCB inspection GIFs and screenshots. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.3.0 | Adds five guided inspection examples, portable recipe packages and an SDK for external inspection modules. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
 | **Vision SDK** | 3.6.0 | Expands the reusable 2D and 3D inspection tools. New C# samples show how to correct X/Y position and rotation with [intersecting lines](https://github.com/Noah8218/OpenVisionLab-Vision-SDK#align-to-a-line-intersection) or [pattern matching](https://github.com/Noah8218/OpenVisionLab-Vision-SDK#align-by-pattern-position-and-angle). [Changelog](https://github.com/Noah8218/OpenVisionLab-Vision-SDK/blob/main/CHANGELOG.md) |
