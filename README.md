@@ -42,16 +42,17 @@
   </tr>
   <tr>
     <td width="360" valign="top">
-      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab-Labeling-Studio/main/docs/tutorial/images/readme/en/hero-smart-mask.gif" alt="Review a Smart Mask candidate, confirm it, then save and advance" width="360"></a>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab-Labeling-Studio/main/docs/tutorial/images/readme/ko/hero-smart-mask.gif" alt="Label 20 capsules individually with Smart Mask, then save and reopen the photo" width="360"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Labeling Studio</a></h3>
       <p>Label industrial images, train and compare models, and run inference on one PC.</p>
       <ul>
         <li>Create boxes, polygons, masks and image-level OK/NG decisions.</li>
-        <li>Review Smart Mask candidates before applying and saving labels.</li>
+        <li>Review and confirm a separate mask for each capsule. The 12-second demo uses the Korean interface of a development build and omits drag motion and waits.</li>
       </ul>
-      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Repository</a>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Repository</a> · <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/docs/tutorial/images/readme/ko/hero-smart-mask.mp4">Watch the demo</a><br>
+      <small>VisA photo by Yang Zou et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Masks added in the app.</small>
     </td>
   </tr>
   <tr>
@@ -118,7 +119,7 @@
 
 | Project | Latest version | What changed |
 | --- | --- | --- |
-| **Labeling Studio** | 0.4.4 | Ran the full workflow on real PCB images (VisA PCB4): labels imported, YOLOv8n and YOLO11n trained and compared in the app, and TensorRT engines built with the edge runtime. Label import now keeps the chosen split. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
+| **Labeling Studio** | 0.4.5 | The new Smart Mask demo shows 20 capsule masks in one photo, from individual confirmation to saving and reopening. Application features are unchanged. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
 | **2D Workbench** | 2.4.0 | Start with an editable example, connect measurements between steps and see the matched area rotate with the part. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.10.0 | Adds recipe step transfer, Step Height editing and NG location review. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.4.0 | Teach multiple axes, reuse process blocks and trace a product through a simulated run. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
