@@ -28,14 +28,14 @@
 <table>
   <tr>
     <td width="360" valign="top">
-      <a href="https://github.com/Noah8218/OpenVisionLab"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab/main/docs/assets/demo/readme-workflows/workbench-tour.gif" alt="2D Workbench showing color masks, a USB connector inspection and PCB alignment" width="360"></a>
+      <a href="https://github.com/Noah8218/OpenVisionLab"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab/main/docs/assets/demo/readme-workflows/matching.gif" alt="2D Workbench follows the second of four inductors as the board rotates, then skips the measurement when the inductor is covered" width="360"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab">2D Workbench</a></h3>
       <p>Build and test 2D inspections on Windows.</p>
       <ul>
-        <li>Connect Edge Matching, Align and Mean to measure the same region after the board rotates.</li>
-        <li>Save the recipe and compare results across a batch of images.</li>
+        <li>Find the same inductor on a rotated board, align the image and measure brightness in a fixed region.</li>
+        <li>Compare each step’s input and output to see why a measurement was skipped.</li>
       </ul>
       <a href="https://github.com/Noah8218/OpenVisionLab">Repository</a> · <a href="https://github.com/Noah8218/OpenVisionLab#license">Image credits</a>
     </td>
@@ -119,7 +119,7 @@
 | Project | Latest version | What changed |
 | --- | --- | --- |
 | **Labeling Studio** | 0.4.4 | Ran the full workflow on real PCB images (VisA PCB4): labels imported, YOLOv8n and YOLO11n trained and compared in the app, and TensorRT engines built with the edge runtime. Label import now keeps the chosen split. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
-| **2D Workbench** | 2.3.0 | Create masks from color or local contrast, measure aligned parts, and review detections across images. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
+| **2D Workbench** | 2.4.0 | Start with an editable example, connect measurements between steps and see the matched area rotate with the part. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.10.0 | Adds recipe step transfer, Step Height editing and NG location review. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.3.0 | Adds five guided inspection examples, portable recipe packages and an SDK for external inspection modules. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
 | **Vision SDK** | 3.6.0 | Expands the reusable 2D and 3D inspection tools. New C# samples show how to correct X/Y position and rotation with [intersecting lines](https://github.com/Noah8218/OpenVisionLab-Vision-SDK#align-to-a-line-intersection) or [pattern matching](https://github.com/Noah8218/OpenVisionLab-Vision-SDK#align-by-pattern-position-and-angle). [Changelog](https://github.com/Noah8218/OpenVisionLab-Vision-SDK/blob/main/CHANGELOG.md) |
