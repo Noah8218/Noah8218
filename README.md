@@ -46,7 +46,7 @@
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Labeling Studio</a></h3>
-      <p>Label industrial images, train and compare models, and run inference on one PC.</p>
+      <p>Label images and 3D point clouds, train models and compare missed defects on one PC.</p>
       <ul>
         <li>Create boxes, polygons, masks and image-level OK/NG decisions.</li>
         <li>Review and confirm a separate mask for each capsule. The 12-second demo uses the Korean interface of a development build and omits drag motion and waits.</li>
@@ -119,7 +119,7 @@
 
 | Project | Latest version | What changed |
 | --- | --- | --- |
-| **Labeling Studio** | 0.4.5 | The new Smart Mask demo shows 20 capsule masks in one photo, from individual confirmation to saving and reopening. Application features are unchanged. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
+| **Labeling Studio** | 0.5.0 | Edit 3D height maps, refine part of a Smart Mask and find the same box in the next image. Open a missed defect from model comparison, fix its label and return to re-evaluate. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
 | **2D Workbench** | 2.4.0 | Start with an editable example, connect measurements between steps and see the matched area rotate with the part. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.10.0 | Adds recipe step transfer, Step Height editing and NG location review. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.4.0 | Teach multiple axes, reuse process blocks and trace a product through a simulated run. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
