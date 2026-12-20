@@ -120,7 +120,7 @@
 | Project | Latest version | What changed |
 | --- | --- | --- |
 | **Labeling Studio** | 0.5.0 | Edit 3D height maps, refine part of a Smart Mask and find the same box in the next image. Open a missed defect from model comparison, fix its label and return to re-evaluate. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
-| **2D Workbench** | 2.5.0 | Trace inputs across the pipeline, preview formulas and run a step with only the tools it depends on. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
+| **2D Workbench** | 2.5.1 | Reduce handle fluctuations during repeated inspections and discard results that arrive after a timeout or cancellation. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.10.0 | Adds recipe step transfer, Step Height editing and NG location review. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.4.0 | Teach multiple axes, reuse process blocks and trace a product through a simulated run. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
 | **Vision SDK** | 3.6.0 | Expands the reusable 2D and 3D inspection tools. New C# samples show how to correct X/Y position and rotation with [intersecting lines](https://github.com/Noah8218/OpenVisionLab-Vision-SDK#align-to-a-line-intersection) or [pattern matching](https://github.com/Noah8218/OpenVisionLab-Vision-SDK#align-by-pattern-position-and-angle). [Changelog](https://github.com/Noah8218/OpenVisionLab-Vision-SDK/blob/main/CHANGELOG.md) |
