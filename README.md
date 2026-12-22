@@ -12,18 +12,9 @@
 
 </div>
 
-## OpenVisionLab in action
+## OpenVisionLab development progress
 
-**One connector is missing a pin. Why does the robot reject the one with all 11?**
-
-[![Two robots sort connectors as 2D inspection finds a missing pin, Labeling marks the gap, and 3D inspection flags a raised pin on another connector.](assets/connector-four-apps.gif)](assets/connector-four-apps.gif)
-
-[2D Workbench](https://github.com/Noah8218/OpenVisionLab) counts only 10 pins on the second connector.
-Watch the green box in [Labeling Studio](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio) close in on the empty slot for pin 6.
-The third connector passes the 2D check, but [3D Studio](https://github.com/Noah8218/OpenVisionLab-3D-Studio) finds that pin 8 sticks out too far.
-[Machine Studio](https://github.com/Noah8218/OpenVisionLab-Machine-Studio) sends both to the reject tray.
-
-*This preview uses a custom demo runner and synthetic images and height maps. Playback is condensed. Select the GIF for full size.*
+[![OpenVisionLab connector inspection simulation across four apps](assets/connector-four-apps.gif)](assets/connector-four-apps.gif)
 
 ## Start here
 
