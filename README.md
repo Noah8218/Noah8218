@@ -42,16 +42,16 @@
   </tr>
   <tr>
     <td width="360" valign="top">
-      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab-Labeling-Studio/main/docs/tutorial/images/readme/ko/hero-smart-mask.gif" alt="Label 20 capsules individually with Smart Mask, then save and reopen the photo" width="360"></a>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio"><img src="https://raw.githubusercontent.com/Noah8218/OpenVisionLab-Labeling-Studio/main/docs/tutorial/images/readme/en/hero-smart-mask.gif" alt="Use one capsule mask to find 19 more, refine an outline and reopen all 20 saved labels" width="360"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Labeling Studio</a></h3>
       <p>Label images and 3D point clouds, train models and compare missed defects on one PC.</p>
       <ul>
         <li>Create boxes, polygons, masks and image-level OK/NG decisions.</li>
-        <li>Review and confirm a separate mask for each capsule. The 12-second demo uses the Korean interface of a development build and omits drag motion and waits.</li>
+        <li>In the demo, Smart Mask finds 19 more capsules from one reference mask. After one outline correction, all 20 labels are saved and reopened. The clip skips waits and shortens some drags.</li>
       </ul>
-      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Repository</a> · <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/docs/tutorial/images/readme/ko/hero-smart-mask.mp4">Watch the demo</a><br>
+      <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio">Repository</a> · <a href="https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/docs/tutorial/images/readme/en/hero-smart-mask.mp4">Watch the demo</a><br>
       <small>VisA photo by Yang Zou et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Masks added in the app.</small>
     </td>
   </tr>
@@ -119,7 +119,7 @@
 
 | Project | Latest version | What changed |
 | --- | --- | --- |
-| **Labeling Studio** | 0.5.0 | Edit 3D height maps, refine part of a Smart Mask and find the same box in the next image. Open a missed defect from model comparison, fix its label and return to re-evaluate. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
+| **Labeling Studio** | 0.6.0 | Find similar masks in one photo, locate saved labels in the next and filter differences between two models. [Release notes](https://github.com/Noah8218/OpenVisionLab-Labeling-Studio/blob/main/RELEASE_NOTES.md) |
 | **2D Workbench** | 2.5.1 | Reduce handle fluctuations during repeated inspections and discard results that arrive after a timeout or cancellation. [Changelog](https://github.com/Noah8218/OpenVisionLab/blob/main/CHANGELOG.md) |
 | **3D Studio** | 0.10.0 | Adds recipe step transfer, Step Height editing and NG location review. [Changelog](https://github.com/Noah8218/OpenVisionLab-3D-Studio/blob/main/CHANGELOG.md) |
 | **Machine Studio** | 0.4.0 | Teach multiple axes, reuse process blocks and trace a product through a simulated run. [Changelog](https://github.com/Noah8218/OpenVisionLab-Machine-Studio/blob/main/CHANGELOG.md) |
