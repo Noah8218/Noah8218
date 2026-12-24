@@ -16,6 +16,8 @@
 
 [![OpenVisionLab connector inspection simulation across four apps](assets/connector-four-apps.gif)](assets/connector-four-apps.gif)
 
+Simulated connector line. Waiting time is shortened.
+
 ## Start here
 
 | I want to… | Project | Status |
